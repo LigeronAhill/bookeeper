@@ -7,10 +7,10 @@ import (
 )
 
 func main() {
-	// err := api.GetArchive()
-	// if err != nil {
-	// 	log.Fatal(err)
-	// }
+	err := api.GetArchive()
+	if err != nil {
+		log.Fatal(err)
+	}
 	categories, err := api.GetCategories()
 	if err != nil {
 		log.Fatal(err)
